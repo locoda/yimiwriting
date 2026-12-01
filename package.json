@@ -13,16 +13,16 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.1",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.6",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
     "astro-seo": "^1.2.0",
     "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "optionalDependencies": {
     "@esbuild/darwin-x64": "^0.28.2",
-    "@rollup/rollup-darwin-x64": "^4.65.0"
+    "@rollup/rollup-darwin-x64": "^4.68.8"
   }
 }
