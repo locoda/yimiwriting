@@ -12,14 +12,14 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.1",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
     "astro-seo": "^1.2.0",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3"
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   },
   "optionalDependencies": {
     "@esbuild/darwin-x64": "^0.28.2",

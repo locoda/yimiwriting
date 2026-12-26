@@ -1,3 +1,7 @@
 overrides:
-  postcss-selector-parser: ^7.1.6
+  postcss-selector-parser: ^7.1.8
   source-map-js: ^1.2.2
+  # svgo 4.1.0 (latest) still asks for css-select ^6 / css-what ^7, which have
+  # no patched release. Drop both once svgo ships with css-select 7 / css-what 8.
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
